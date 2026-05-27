@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>サポート・お問い合わせ | Kyoiru</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f6f1e7;
+      --surface: #fffaf2;
+      --ink: #2e2a24;
+      --muted: #695f52;
+      --border: #e4d8c8;
+      --accent: #267c86;
+    }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.75;
+    }
+    main {
+      width: min(920px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 40px 0 56px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(28px, 5vw, 42px);
+      line-height: 1.25;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 20px;
+      line-height: 1.45;
+    }
+    h3 {
+      margin: 18px 0 8px;
+      font-size: 16px;
+      line-height: 1.45;
+    }
+    p {
+      margin: 0 0 12px;
+    }
+    a {
+      color: var(--accent);
+      font-weight: 700;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 14px;
+    }
+    ul, ol {
+      margin: 0 0 12px;
+      padding-left: 1.4em;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px;
+      margin: 16px 0;
+    }
+    .updated {
+      color: var(--muted);
+      font-size: 13px;
+      margin-bottom: 12px;
+    }
+    .steps {
+      counter-reset: step;
+      list-style: none;
+      padding-left: 0;
+    }
+    .steps li {
+      position: relative;
+      padding-left: 42px;
+    }
+    .steps li::before {
+      counter-increment: step;
+      content: counter(step);
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 28px;
+      height: 28px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #fffaf2;
+      text-align: center;
+      line-height: 28px;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <p class="updated">Kyoiru</p>
+        <h1>サポート・お問い合わせ</h1>
+      </div>
+      <nav>
+        <a href="index.html">サポート・法務トップ</a>
+        <a href="en/support.html">English</a>
+      </nav>
+    </header>
+
+    <section class="card">
+      <p class="updated">対象アプリ：Kyoiru</p>
+      <p>Kyoiruの使い方、ログイン、サブスクリプション、購入復元、退会、友達・グループ、見守り、位置情報、不具合については、アプリ内の問い合わせフォームからお問い合わせください。</p>
+    </section>
+
+    <section class="card">
+      <h2>運営者情報</h2>
+      <p><strong>運営者：</strong>株式会社corecty</p>
+      <p><strong>所在地：</strong>〒154-0024 東京都世田谷区三軒茶屋2丁目11-14</p>
+      <p><strong>代表者：</strong>加藤優介</p>
+      <p><strong>問い合わせ方法：</strong>アプリ内の問い合わせフォーム</p>
+    </section>
+
+    <section class="card">
+      <h2>問い合わせ方法</h2>
+      <p>アプリにログインできる場合は、アプリ内フォームからお問い合わせください。</p>
+      <ol class="steps">
+        <li>Kyoiruアプリを開きます。</li>
+        <li>画面下部の「設定」を開きます。</li>
+        <li>「お問い合わせ」を選択します。</li>
+        <li>内容を入力して送信してください。</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2>対応できる内容</h2>
+      <ul>
+        <li>メールリンク認証、Appleログイン、LINEログインに関する問題</li>
+        <li>プロフィール、ユーザーID、友達、グループに関する質問</li>
+        <li>見守り機能、位置情報、緊急連絡先に関する質問</li>
+        <li>サブスクリプション、購入復元、解約方法に関する確認</li>
+        <li>退会、データ削除、プライバシーに関する相談</li>
+        <li>不具合報告、表示崩れ、動作不良の報告</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>よくある質問</h2>
+      <h3>ログインできません。</h3>
+      <p>メールリンク認証、Appleログイン、LINEログインのいずれを利用しているか、表示されたエラー内容、利用端末を添えてお問い合わせください。</p>
+
+      <h3>サブスクリプションが反映されません。</h3>
+      <p>アプリの設定画面から購入復元を実行してください。App Storeの購入状態を確認し、反映を試みます。</p>
+
+      <h3>退会するとサブスクリプションも解約されますか？</h3>
+      <p>いいえ。アカウント削除はApp Storeのサブスクリプション解約を意味しません。解約はApple IDのサブスクリプション管理画面から行ってください。</p>
+
+      <h3>位置情報はいつ共有されますか？</h3>
+      <p>位置情報は、利用者がOS権限で明示的に許可し、見守り機能の設定で必要な場合にのみ利用されます。</p>
+    </section>
+
+    <section class="card">
+      <h2>関連ページ</h2>
+      <ul>
+        <li><a href="terms.html">利用規約</a></li>
+        <li><a href="privacy-policy.html">プライバシーポリシー</a></li>
+        <li><a href="commerce-disclosure.html">特定商取引法に基づく表記</a></li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
